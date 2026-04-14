@@ -1,0 +1,5 @@
+WEATHER_API_BASE_URL=https://apis.data.go.kr/1360000/VilageFcstInfoService_2.0/getUltraSrtNcst
+WEATHER_API_KEY=여기에_기상청_서비스키
+
+ENABLE_HUMAN_PARSING=True
+HUMAN_PARSING_MODEL=fashn-ai/fashn-human-parser

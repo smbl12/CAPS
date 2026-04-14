@@ -1,0 +1,36 @@
+[실행 순서]
+
+1) 프로젝트 폴더로 이동
+cd be
+
+2) 가상환경 생성
+python -m venv venv
+
+3) 가상환경 활성화 (Windows PowerShell)
+.\venv\Scripts\Activate.ps1
+
+4) 패키지 설치
+pip install -r requirements.txt
+pip install torch
+
+5) 서버 실행
+uvicorn app.main:app --reload
+
+6) Swagger 문서 열기
+http://127.0.0.1:8000/docs
+
+[테스트 순서]
+
+1. 회원가입 / 로그인
+2. POST /captures/analyze-person
+   - 사람 사진 1장 업로드
+3. POST /captures/{session_id}/save-selected
+   - 저장할 옷 선택
+4. GET /weather/current?lat=37.5665&lon=126.9780
+5. GET /recommendations/today?lat=37.5665&lon=126.9780
+
+[중요]
+- .env 파일은 be 폴더 안에 둔다.
+- requirements.txt 설치 후 torch를 따로 설치한다.
+- 사람 사진은 한 명만 나오게, 옷이 잘 보이게 찍는 게 좋다.
+- 서버 종료는 Ctrl + C

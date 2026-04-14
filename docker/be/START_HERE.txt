@@ -1,0 +1,21 @@
+이 폴더에 들어있는 파일은 현재 백엔드 실행용으로 정리된 최종본이다.
+
+포함 파일:
+- .env
+- 가상환경.txt
+
+적용 위치:
+- be/.env
+- be/가상환경.txt
+
+바로 할 것:
+1. 이 폴더 안의 .env 를 be 폴더로 복사
+2. 이 폴더 안의 가상환경.txt 를 참고해서 실행
+3. be 폴더에서 아래 명령 실행
+   pip install -r requirements.txt
+   pip install torch
+   uvicorn app.main:app --reload
+
+실행 후 확인:
+- http://127.0.0.1:8000/docs
+- /weather/current 호출 결과에서 source 값이 kma 인지 확인
